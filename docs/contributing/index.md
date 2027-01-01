@@ -27,7 +27,8 @@ The are many more ways one can get involved:
 Before reporting a bug or suggesting a feature, it might be a good idea to search if it has been
 reported already.
 
-If you think you have found a security issue, please email at support@pastvu.com.
+If you think you have found a security issue, please do not report it publicly,
+follow our [security policy](https://github.com/PastVu/pastvu/security/policy) instead.
 
 ## Code of Conduct
 
